@@ -193,3 +193,19 @@ footer::after{content:'';position:absolute;left:0;right:0;top:-22px;height:40px;
 
 .dark .apl{width:26px;height:26px;flex:none}
 @media (max-width:480px){.top nav{gap:0;flex-wrap:nowrap}.top nav a{padding:8px 9px;font-size:14px}}
+
+/* toys attached to the hero picture card */
+.scene-wrap{position:relative;grid-area:scene}
+.hero .scene-wrap .scene{grid-area:auto}
+.ct{position:absolute;z-index:3;pointer-events:none;filter:drop-shadow(0 10px 10px #0b4d6e55);animation:bob 5s ease-in-out infinite}
+.ct.c1{width:96px;top:-26px;right:-22px;animation-delay:-2s}
+.ct.c2{width:84px;bottom:-24px;left:-24px;animation-delay:-3.5s}
+.ct.c3{width:92px;bottom:-20px;right:-18px;animation-delay:-1s}
+@media (max-width:700px){.ct.c1{width:62px;top:-18px;right:-8px}.ct.c2{width:56px;bottom:-16px;left:-8px}.ct.c3{width:60px;bottom:-14px;right:-6px}}
+/* neat toy row in the final call to action */
+.toyrow{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,2vw,18px);margin:0 0 18px}
+.toyrow img{width:clamp(40px,6vw,58px);height:auto;filter:drop-shadow(0 6px 6px #0b4d6e40);animation:bob 4s ease-in-out infinite}
+.toyrow img:nth-child(2){animation-delay:-.8s}.toyrow img:nth-child(3){animation-delay:-1.6s}.toyrow img:nth-child(4){animation-delay:-2.4s}.toyrow img:nth-child(5){animation-delay:-3.2s}
+@media (prefers-reduced-motion:reduce){.ct,.toyrow img{animation:none}}
+.hero .in{padding-bottom:clamp(56px,6vw,96px)}
+.toyrow{align-items:center}
