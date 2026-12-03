@@ -190,3 +190,6 @@ footer::after{content:'';position:absolute;left:0;right:0;top:-22px;height:40px;
 }
 @media (prefers-reduced-motion:reduce){.toy,.final .ft{animation:none}}
 @media (max-width:700px){.final .ft{width:46px}.final .ft.a{left:3%;top:3%}}
+
+.dark .apl{width:26px;height:26px;flex:none}
+@media (max-width:480px){.top nav{gap:0;flex-wrap:nowrap}.top nav a{padding:8px 9px;font-size:14px}}
